@@ -1,29 +1,35 @@
-|시나리오|API 목록|url|explan|예상일정|예상소요시간|개발일정|개발시간|링크|
-|---------|-----------|-------|-----------|------------|---------|---------|------------|---------|
-|사용자 시나리오|회원가입 API|POST /user/join|회원가입|07월 16일|30min|07월 16일|30min|[설명](https://github.com/thdnjs957/shopping_mall_project/wiki/joinAPI)|
-||로그인 API|POST /user/login|로그인|07월 16일||||[설명](https://github.com/thdnjs957/shopping_mall_project/wiki/loginAPI)|
-||회원정보수정 API|POST /user/update|회원 정보 수정|07월 16일||||[설명](https://github.com/thdnjs957/shopping_mall_project/wiki/updateAPI)|
-||회원중복체크 API|GET /user/checkId||07월 16일||||[설명](https://github.com/thdnjs957/shopping_mall_project/wiki/checkEmailAPI)|
-||회원 주문 API|POST /order|주문하기||
-|||GET /order|주문내역 확인||
-||회원 장바구니 API|POST /basket|장바구니 담기||
-|||GET /basket|장바구니 조희||
-|||DELETE /basket|장바구니 삭제||
-||배송 관리 API|GET /addr|배송지 목록 조회|07월 17일|
-|||POST /addr/register|배송지 등록|07월 18일|
-|||PUT /addr|배송지 수정|07월 17일|
-|||DELETE /addr|배송지 삭제|07월 17일|
-||상품 조회 API|GET /product/{category_no}|상품 조회|07월 18일|
-||상품 상세 조회 API|GET /product/{category_no}/{product_no}|상품 상세 조회||
-|관리자 시나리오|상품관리 API|GET /product|상품 목록 조회||
-|||POST /product|상품 목록 조회||
-|||POST /product/register|상품 등록||
-|||PUT /product|상품 수정||
-|||DELETE /product|상품 삭제||
-||카테고리 관리 API|GET /category|카테고리 조회||
-|||POST /category/register|카테고리 등록||
-|||PUT /category|카테고리 수정||
-|||DELETE /category|카테고리 삭제||
-||회원 관리 API|GET /userManage|회원 조회||
-|||POST /userManage/searchUser|회원 검색 후 조회||
-|　　　　|　　　　　　　　|　　　　　　　　|　　　　　　　　|　　　　　　　|　　　　　　|　　　　　　|　　　　　　|　　　　　　　|
+|                 | API 목록          | url                                     | explan             | 예상일정  | 예상소요시간 | 개발일정  | 개발시간 | 작업결과서 | 비고                                   |
+|-----------------|-------------------|-----------------------------------------|--------------------|-----------|--------------|-----------|----------|------------|----------------------------------------|
+| 사용자 시나리오 | 회원가입 API      | POST /user/join                         | 회원가입           | 07월 16일 | 0.5H         | 07월 16일 | 0.5H     |            |                                        |
+|                 | 로그인 API        | POST /user/login                        | 로그인             | 07월 16일 | 0.5H         | 07월 16일 | 0.5H     |            |                                        |
+|                 | 회원정보수정 API  | POST /user/update                       | 회원 정보 수정     | 07월 17일 | 0.5H         | 07월 17일 | 0.5H     |            |                                        |
+|                 | 회원중복체크 API  | GET /user/checkId                       | 중복 체크          | 07월 17일 | 0.5H         | 07월 17일 | 0.5H     |            |                                        |
+|                 |                   |                                         |                    |           |              |           |          |            |                                        |
+|                 | 배송 관리 API     | GET /address                            | 배송지 목록 조회   | 07월 18일 | 0.5H         | 07월 18일 | 0.5H     |            |                                        |
+|                 |                   | POST /address                           | 배송지 등록        | 07월 18일 | 0.5H         | 07월 18일 | 0.5H     |            |                                        |
+|                 |                   | DELETE /address                         | 배송지 삭제        | 07월 19일 | 0.5H         | 07월 19일 | 0.5H     |            |                                        |
+|                 |                   | PUT /address                            | 배송지 수정        | 07월 19일 | 0.5H         | 07월 19일 | 0.5H     |            |                                        |
+|                 | 상품 조회 API     | GET /product/{category_no}              | 상품 목록 조회     | 07월 22일 | 1H           | 07월 22일 | 0.7H     |            |                                        |
+|                 |                   | GET /product/{category_no}/{product_no} | 상품 상세 조회     | 07월 22일 | 1H           | 07월 22일 | 0.7H     |            |                                        |
+|                 |                   | POST /product/getNo                     | 상품옵션 번호 조회 | 07월 22일 | 1H           | 07월 22일 | 0.5H     |            |                                        |
+|                 | 회원 장바구니 API | POST /basket/register                   | 장바구니 담기      | 07월 26일 | 1H           | 07월 29일 | 1.5H     |            | 관리자 상품등록에서 약간 일정이 밀렸다 |
+|                 |                   | GET /basket/{no}                        | 장바구니 조회      | 07월 26일 | 1H           | 07월 29일 | 1H       |            |                                        |
+|                 |                   | DELETE /basket                          | 장바구니 삭제      | 07월 26일 | 1H           | 07월 29일 | 1H       |            |                                        |
+|                 |                   | POST /basket/check                      | 장바구니 상품 유무 | 07월 29일 | 1H           | 07월 29일 | 1H       |            |                                        |
+|                 |                   | PUT /basket                             | 장바구니 수정      | 07월 29일 | 1H           | 07월 30일 | 1H       |            |                                        |
+|                 | 회원 주문 API     | GET /order                              | 주문 조회          | 07월 30일 | 1H           | 07월 31일 | 1H       |            |                                        |
+|                 |                   | POST /order/register                    | 주문 담기          | 07월 30일 | 2H           | 07월 31일 | 2.5H     |            |                                        |
+|                 |                   |                                         |                    |           |              |           |          |            |                                        |
+| 관리자 시나리오 | 상품관리 API      | GET /product                            | 상품목록 조회      | 07월 23일 | 1H           | 07월 23일 | 2H       |            |                                        |
+| /api/admin +    |                   | POST /product/register                  | 상품 등록          | 07월 23일 | 1H           | 07월 24일 | 2.5H     |            |                                        |
+|                 |                   | POST /product                           | 상품 검색 후 조회  | 07월 24일 |              | 07월 24일 |          |            |                                        |
+|                 |                   | PUT /product                            | 상품 수정          | 07월 24일 | 1H           | 07월 25일 | 1.5H     |            |                                        |
+|                 |                   | DELETE /product                         | 상품 삭제          | 07월 24일 | 1H           | 07월 25일 | 0.7H     |            |                                        |
+|                 |                   |                                         |                    |           |              |           |          |            |                                        |
+|                 | 카테고리 관리 API | GET /category/register                  | 카테고리 조회      | 07월 25일 | 1H           | 07월 25일 | 0.7H     |            |                                        |
+|                 |                   | POST /category                          | 카테고리 등록      | 07월 25일 | 1H           | 07월 25일 | 1H       |            |                                        |
+|                 |                   | PUT /category                           | 카테고리 수정      | 07월 25일 | 1H           | 07월 26일 | 0.7H     |            |                                        |
+|                 |                   | DELETE /category                        | 카테고리 삭제      | 07월 25일 | 1H           | 07월 26일 | 0.7H     |            |                                        |
+|                 |                   |                                         |                    |           |              |           |          |            |                                        |
+|                 | 회원 관리 API     | GET /userManage                         | 회원 조회          | 07월 22일 | 1H           |           |          |            |                                        |
+|                 |                   | POST /userManage                        | 회원 검색 후 조회  | 07월 22일 | 1H           |           |          |            |                                        |
