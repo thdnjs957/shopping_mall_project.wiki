@@ -32,4 +32,4 @@
 |                 |                   | DELETE /category                        | 카테고리 삭제      | 07월 25일 | 1H           | 07월 26일 | 0.7H     |            |                                        |
 |                 |                   |                                         |                    |           |              |           |          |            |                                        |
 |                 | 회원 관리 API     | GET /userManage                         | 회원 조회          | 07월 22일 | 1H           |           |          |            |                                        |
-|                 |                   | POST /userManage                        | 회원 검색 후 조회  | 07월 22일 | 1H           |           |          |            |                                        |
+|                 |                   | POST /userManage                        | 회원 검색 후 조회  | 07월 22일 | 1H           |　　　　|　　　　　　　　|　　　　　　　　|　　　　　　　　|　　　　　　　|　　　　　　|　　　　　　|　　　　　　|　　　　　　　|
