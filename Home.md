@@ -34,3 +34,16 @@
 |                 | 회원 관리 API     | GET /userManage                         | 회원 조회          | 07월 22일 | 1H           |           |          |            | 관리자 기능 중 회원 관리 시스템도 만들 예정이였지만 사용자 시나리오에서 장바구니 기능과 주문기능이 우선적으로 더 필요한 기능이라고 생각해 먼저 진행했다. 남은 시간동안 추가해서 개발할 예정이다 |
 |                 |                   | POST /userManage                        | 회원 검색 후 조회  | 07월 22일 | 1H           |           |          |            |                                                                                                                                                                                                 |
 |　　　　|　　　　　　　　|　　　　　　　　|　　　　　|　　　　|　　　　　　|　　　　　　|　　　　　|　　|　　　　　　　　　　　　　　　|
+
+
+<br>
+<br>
+
+![swaggerUI](https://github.com/thdnjs957/shopping_mall_docs/blob/master/3%EC%A3%BC%EC%B0%A8/swaggerUI.png)
+
+<br>
+
+![](https://github.com/thdnjs957/shopping_mall_docs/blob/master/3%EC%A3%BC%EC%B0%A8/erd.PNG)
+
+
+
